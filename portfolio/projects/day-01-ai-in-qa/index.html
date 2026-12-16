@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Amin Khan's learning case study on AI-assisted QA and telecom package test design.">
+<title>AI in Software Testing | Amin Khan</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#121b2e;--text:#eef4ff;--muted:#a7b4ca;--blue:#60a5fa;--violet:#a78bfa;--mint:#5eead4}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#1d2b50 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+main{width:min(900px,calc(100% - 36px));margin:64px auto}.eyebrow{color:var(--mint);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.08;letter-spacing:-.04em;margin:.5rem 0 1rem}
+h2{font-size:1.35rem;margin:0 0 .7rem}p,li{color:var(--muted)}.lead{font-size:1.15rem;max-width:720px}
+.panel{background:linear-gradient(145deg,rgba(22,34,57,.96),rgba(15,23,42,.96));border:1px solid rgba(148,163,184,.2);border-radius:20px;padding:26px;margin:22px 0;box-shadow:0 18px 55px rgba(37,99,235,.10);transition:transform .25s,box-shadow .25s}
+.panel:hover{transform:translateY(-3px);box-shadow:0 22px 65px rgba(139,92,246,.16)}
+.tag{display:inline-block;padding:5px 11px;border-radius:99px;background:rgba(96,165,250,.12);color:var(--blue);font-size:.82rem;margin:4px 5px 4px 0}
+a{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline}.back{display:inline-block;margin-bottom:30px}
+ul{padding-left:22px}.note{border-left:3px solid var(--violet);padding:10px 16px;background:rgba(167,139,250,.07);border-radius:0 10px 10px 0}
+footer{color:var(--muted);font-size:.9rem;margin:45px 0 20px}
+@media(max-width:600px){main{margin:34px auto}.panel{padding:20px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body><main>
+<a class="back" href="../../index.html">← Back to portfolio</a>
+<div class="eyebrow">Learning case study · AI-assisted QA</div>
+<h1>AI in Software Testing</h1>
+<p class="lead">Exploring how Generative AI can support test design while keeping requirement validation, risk assessment and QA decisions grounded in confirmed information.</p>
+<div><span class="tag">Generative AI</span><span class="tag">LLMs</span><span class="tag">Test Design</span><span class="tag">Telecom QA</span></div>
+<section class="panel"><h2>Project overview</h2>
+<p>This foundational learning exercise uses a telecom internet-package purchase requirement: a customer can purchase a BDT 149 package using mobile balance. The goal is to examine how an LLM can draft candidate test scenarios and how a QA engineer reviews them.</p></section>
+<section class="panel"><h2>Confirmed requirement facts</h2><ul><li>Package price: BDT 149.</li><li>Payment method: mobile balance.</li><li>Customer must have sufficient balance.</li></ul></section>
+<section class="panel"><h2>Requirement gaps identified</h2><ul><li>Whether exact balance of BDT 149 is sufficient.</li><li>Eligibility of inactive or suspended customers.</li><li>Balance handling after failure or timeout.</li><li>Package activation timing.</li><li>Retry and duplicate-submission behavior.</li><li>Possible additional fees and confirmation details.</li></ul></section>
+<section class="panel"><h2>QA review approach</h2><ol><li>Separate confirmed facts from assumptions.</li><li>Use AI to draft positive, negative, boundary and edge-case ideas.</li><li>Check every suggestion against the requirement.</li><li>Mark unspecified behavior as a clarification question.</li><li>Finalize expected results only after rules are confirmed.</li></ol></section>
+<section class="panel"><h2>Key learning</h2><p>AI-generated test cases are drafts, not approved test cases. An LLM can produce plausible but incorrect assumptions, so human QA review and requirement traceability remain essential.</p><p class="note">This is a learning case study. It does not claim production AI integration, automated execution or measured business outcomes.</p></section>
+<section class="panel"><h2>Skills demonstrated</h2><p>Requirement analysis · Test scenario design · Boundary analysis · Risk identification · AI output validation · Telecom domain understanding</p></section>
+<footer>© Amin Khan · <a href="https://github.com/AminKhanzit">GitHub</a> · <a href="https://aminkhanzit.github.io/">Portfolio</a></footer>
+</main></body></html>
