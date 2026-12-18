@@ -4,26 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="Amin Khan's learning case study on AI-assisted QA and telecom package test design.">
-  <meta name="theme-color" content="#0c131f">
-  <title>AI in Software Testing | Amin Khan</title>
+  <meta name="theme-color" content="#f8fafc">
+  <title>AI in Software Testing | Md. Amin Khan</title>
   <link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      color-scheme: dark;
-      --bg: #0c131f;
-      --surface: #131d2e;
-      --ink: #f2f4f8;
-      --ink-soft: #9aa7bc;
-      --accent: #3ecf9e;
-      --hairline: rgba(242, 244, 248, 0.13);
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --ink-soft: #475569;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --hairline: rgba(15, 23, 42, 0.1);
     }
     *, *::before, *::after { box-sizing: border-box; }
     body {
       margin: 0;
-      background: var(--bg);
+      background: radial-gradient(80% 50% at 85% 0%, #e8f0fe 0%, var(--bg) 55%);
       color: var(--ink);
       font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
       font-size: 16px;
@@ -31,7 +31,7 @@
       -webkit-font-smoothing: antialiased;
     }
     main {
-      width: min(56rem, calc(100% - 2.5rem));
+      width: min(54rem, calc(100% - 2.5rem));
       margin: clamp(2.5rem, 6vw, 4.5rem) auto;
     }
     .back {
@@ -40,29 +40,32 @@
       gap: 0.4rem;
       font-family: "JetBrains Mono", monospace;
       font-size: 0.82rem;
+      font-weight: 600;
       color: var(--accent);
       text-decoration: none;
-      margin-bottom: 2.25rem;
+      margin-bottom: 2rem;
     }
     .back:hover { text-decoration: underline; }
     .eyebrow {
-      font-family: "JetBrains Mono", monospace;
-      font-size: 0.76rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
+      display: inline-block;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
       color: var(--accent);
-      margin-bottom: 0.75rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      margin-bottom: 0.85rem;
     }
     h1 {
-      font-family: "Archivo", system-ui, sans-serif;
-      font-size: clamp(2.1rem, 5.2vw, 3.6rem);
-      line-height: 1.04;
+      font-size: clamp(2.1rem, 5vw, 3.4rem);
+      font-weight: 800;
+      line-height: 1.06;
       letter-spacing: -0.03em;
       margin: 0 0 1rem;
     }
     .lead {
-      font-size: 1.12rem;
-      color: #c2ccd9;
+      font-size: 1.1rem;
+      color: var(--ink-soft);
       max-width: 62ch;
       margin: 0 0 1.4rem;
     }
@@ -77,20 +80,21 @@
       font-size: 0.75rem;
       padding: 0.3rem 0.65rem;
       border-radius: 6px;
-      background: rgba(62, 207, 158, 0.1);
-      border: 1px solid rgba(62, 207, 158, 0.32);
-      color: var(--accent);
+      background: #ffffff;
+      border: 1px solid var(--hairline);
+      color: var(--ink-soft);
     }
     .panel {
       background: var(--surface);
       border: 1px solid var(--hairline);
       border-radius: 14px;
       padding: clamp(1.35rem, 3vw, 1.85rem);
-      margin-bottom: 1.15rem;
+      margin-bottom: 1.1rem;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px -10px rgba(15, 23, 42, 0.06);
     }
     h2 {
-      font-family: "Archivo", system-ui, sans-serif;
-      font-size: 1.25rem;
+      font-size: 1.2rem;
+      font-weight: 700;
       margin: 0 0 0.65rem;
     }
     p, li { color: var(--ink-soft); }
@@ -99,10 +103,10 @@
     .note {
       margin-top: 1rem;
       padding: 0.85rem 1rem;
-      border-left: 2px solid var(--accent);
-      background: rgba(62, 207, 158, 0.06);
+      border-left: 3px solid var(--accent);
+      background: var(--accent-soft);
       border-radius: 0 8px 8px 0;
-      color: #cbd5e1;
+      color: var(--ink);
       font-size: 0.92rem;
     }
     footer {
@@ -115,7 +119,7 @@
       font-size: 0.86rem;
       color: var(--ink-soft);
     }
-    footer a { color: var(--accent); text-decoration: none; }
+    footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
     footer a:hover { text-decoration: underline; }
     :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
   </style>
@@ -123,7 +127,7 @@
 <body>
   <main>
     <a class="back" href="../../../index.html">← Back to portfolio</a>
-    <p class="eyebrow">Learning case study · AI-assisted QA</p>
+    <p class="eyebrow">Learning Case Study · AI-Assisted QA</p>
     <h1>AI in Software Testing</h1>
     <p class="lead">Exploring how Generative AI can support test design while keeping requirement validation, risk assessment, and QA decisions grounded in confirmed information.</p>
 
