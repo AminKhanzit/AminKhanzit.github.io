@@ -382,13 +382,14 @@ section[id] {
 
 .hero__plane--grid {
   position: absolute;
-  inset: -1.5rem -1rem -1rem -1.5rem;
-  border: 1px solid rgba(242, 244, 248, 0.09);
-  border-radius: var(--sc-r-lg);
-  background-image:
+  inset: -2rem -1.5rem -1.5rem -2rem;
+  background:
+    radial-gradient(62% 58% at 62% 48%, rgba(62, 207, 158, 0.08), transparent 72%),
     linear-gradient(to right, rgba(242, 244, 248, 0.045) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(242, 244, 248, 0.045) 1px, transparent 1px);
-  background-size: 36px 36px;
+  background-size: 100% 100%, 36px 36px, 36px 36px;
+  -webkit-mask-image: radial-gradient(75% 75% at 55% 50%, #000 45%, transparent 100%);
+  mask-image: radial-gradient(75% 75% at 55% 50%, #000 45%, transparent 100%);
   pointer-events: none;
   z-index: 1;
 }
@@ -443,15 +444,15 @@ section[id] {
   position: relative;
   border-radius: var(--sc-r-md);
   overflow: hidden;
-  background: #172336;
-  aspect-ratio: 4 / 4.45;
+  background: #0e1726;
+  aspect-ratio: 4 / 4.6;
 }
 
 .portrait-frame img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 20%;
+  object-position: center 16%;
 }
 
 .portrait-caption {
