@@ -1,0 +1,5 @@
+node_modules/
+scrollcraft/node_modules/
+scrollcraft/lab/
+.DS_Store
+Thumbs.db
